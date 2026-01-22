@@ -1,0 +1,22 @@
+.header {
+  margin:20px 0;
+  background:hsl(200, 60%, 99%);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  .theme {
+    background:hsl(0, 0%, 93%);
+    padding: 10px;;
+    border-radius:8px;
+  }
+} 
+  .dark {
+    background-color: hsl(225, 23%, 24%) ;
+    color: white;
+  }
+  .white {
+     background:hsl(200, 60%, 99%);
+  }

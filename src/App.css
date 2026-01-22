@@ -1,0 +1,48 @@
+.main {
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.filter {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn-wrapper {
+  display: flex;
+  gap: 10px;
+}
+.btn-filter {
+  background-color: white;
+  padding: 15px 25px;
+  border-radius: 22px;
+  border: none;
+  color: black;
+  box-shadow: 5px 5px 5px #525868;
+  cursor: pointer;
+  transition: all 0.6s;
+}
+
+.carts {
+  display: grid;
+  justify-content: center;
+  row-gap: 10px;
+  column-gap: 50px;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: auto auto auto;
+}
+
+.active {
+  background-color: hsl(3, 86%, 64%);
+  color: white;
+}
+.dark {
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+  color: #e6eef8;
+}
+.white {
+    background: linear-gradient(180deg, #EEF8F9 0%, #EBF2FC 100%);
+    color: #072038;
+}
