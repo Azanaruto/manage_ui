@@ -2,7 +2,19 @@ import { Theme } from '../../content/Content'
 import Toggle from '../Toggle/Toggle'
 import './cart.css'
 import { useContext } from 'react'
-const Cart = ({logo,iden,name,description,isActive,handleChange,remove}) => {
+
+type CartProps = {
+  logo: string
+  iden: number
+  name: string
+  description: string
+  isActive: boolean
+  handleChange: (iden: number, checked: boolean) => void
+  remove: (iden: number) => void
+}
+
+
+const Cart = ({logo,iden,name,description,isActive,handleChange,remove}: CartProps) => {
 
   const context = useContext(Theme)
 if (!context) throw new Error('Not found')
